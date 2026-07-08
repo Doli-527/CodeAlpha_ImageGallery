@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <h1>Image Gallery</h1>
+
+    <div class="buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+        <button class="filter-btn" data-filter="city">City</button>
+    </div>
+
+    <div class="gallery">
+
+        <div class="image nature">
+            <img src="images/image1.jpg" alt="Nature 1">
+        </div>
+
+        <div class="image nature">
+            <img src="images/image2.jpg" alt="Nature 2">
+        </div>
+
+        <div class="image city">
+            <img src="images/image3.jpg" alt="City 1">
+        </div>
+
+        <div class="image city">
+            <img src="images/image4.jpg" alt="City 2">
+        </div>
+
+        <div class="image animals">
+            <img src="images/image5.jpg" alt="Animal 1">
+        </div>
+
+        <div class="image animals">
+            <img src="images/image6.jpg" alt="Animal 2">
+        </div>
+
+    </div>
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <div class="counter"></div>
+
+        <button class="prev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <img id="lightbox-img" src="" alt="">
+
+        <a id="downloadBtn" download>
+            <button class="download">Download Image</button>
+        </a>
+
+        <button class="next">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
